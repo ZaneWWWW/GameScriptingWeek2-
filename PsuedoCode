@@ -1,1 +1,70 @@
-If true then yes
+Set sentence To "hello world"
+
+For each character in sentence
+If character is between 'a' and 'z'
+subtract 32 from character
+
+End If statement
+End For statement
+
+Print sentence
+---------------------------------------------
+
+Declare variable number1;
+Declare variable number2;
+
+prompt user for input of number1;
+prompt user for input of number2;
+
+print number1 + number2;
+---------------------------------------------
+
+initialize userInput;
+initialize total;
+
+Use while loop to continue until user enters no
+prompt user to input a number
+if user chooses yes, continue loop
+total += userInput;
+
+display total;
+
+yes continues loop while no ends it
+-----------------------------------------------
+
+initialize maxNum;
+initialize randomNum;
+
+begin loop
+prompt user for maxNum;
+randomNum = rand(o, maxNum);
+print randomNum;
+prompt user if they wish to continue y / n
+if yes, restart loop
+if no, end loop
+-----------------------------------------------
+
+initialize left;
+initialize right;
+initialize randomNum;
+
+loop a couple of times
+randomNum = rand(0, 100);
+print randomNum;
+
+if randomNum % 2 = 0
+print "Right";
+right += 1;
+
+else 
+print "Left;
+left+=1
+
+at the end of the loop, print the totals of the left and right sides
+
+
+
+
+
+
+
